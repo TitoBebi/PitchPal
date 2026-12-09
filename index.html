@@ -1,0 +1,1699 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PitchPal</title>
+
+  <link rel="stylesheet" href="PitchPal.css">
+</head>
+<body>
+
+<div class="app-shell">
+
+  <!-- ==================== TOP NAVIGATION ==================== -->
+  <header class="topbar">
+    <a href="#" class="brand" data-page="home">
+      <span class="brand-icon">♫</span>
+      <span>PitchPal<span class="brand-dot">.</span></span>
+    </a>
+
+    <nav class="nav-links">
+      <button class="nav-link active" data-page="home">Home</button>
+      <button class="nav-link" data-page="music-theory">Music Theory</button>
+      <button class="nav-link" data-page="training">Training</button>
+      <button class="nav-link" data-page="piano">Piano</button>
+      <button class="nav-link" data-page="metronome">Metronome</button>
+      <button class="nav-link" data-page="tuner">Tuner</button>
+    </nav>
+
+    <div class="topbar-label">
+      <span class="status-dot"></span>
+      Your musical journey
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ==================== HOME PAGE ==================== -->
+    <section class="page active" id="home">
+
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">YOUR EAR. YOUR MUSIC. YOUR JOURNEY.</span>
+
+          <h1>
+            Hear the note.<br />
+            <span>Know the music.</span>
+          </h1>
+
+          <p class="hero-description">
+            Train your ears, discover notes, and build the confidence
+            to play music your own way.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-page="music-theory">
+              Start learning <span>→</span>
+            </button>
+
+            <button class="btn btn-secondary" data-page="piano">
+              Explore piano
+            </button>
+          </div>
+
+          <div class="hero-note">
+            <span class="note-symbol">♪</span>
+            <span>Made for self-taught musicians</span>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="glow"></div>
+          <div class="music-orbit orbit-one"></div>
+          <div class="music-orbit orbit-two"></div>
+
+          <div class="note-float note-one">♪</div>
+          <div class="note-float note-two">♫</div>
+
+          <div class="music-card">
+            <div class="music-card-top">
+              <span>YOUR DAILY PRACTICE</span>
+              <span class="music-card-icon">♫</span>
+            </div>
+
+            <div class="sound-wave">
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+            </div>
+
+            <div class="music-card-bottom">
+              <div>
+                <strong>Listen closer.</strong>
+                <p>Every note has a name.</p>
+              </div>
+              <span class="play-icon">▶</span>
+            </div>
+
+            <div class="mini-keyboard">
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+              <i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+
+          <div class="floating-label">
+            <span>✦</span> Find your sound
+          </div>
+        </div>
+      </div>
+
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">YOUR STARTING POINT</span>
+          <h2>What do you want to practice?</h2>
+          <p>Choose a path and start building your musical skills.</p>
+        </div>
+      </div>
+
+
+      <div class="feature-grid">
+
+        <article class="feature-card card" data-page="music-theory">
+          <div class="feature-icon purple">🎼</div>
+          <span class="card-tag">MUSIC FUNDAMENTALS</span>
+          <h3>Understand music theory</h3>
+          <p>Learn musical notes, scales, chords, and the foundations of music.</p>
+          <button class="text-link" data-page="music-theory">
+            Start learning <span>→</span>
+          </button>
+        </article>
+
+        <article class="feature-card card" data-page="training">
+          <div class="feature-icon purple">♫</div>
+          <span class="card-tag">EAR TRAINING</span>
+          <h3>Recognize the notes</h3>
+          <p>Listen to musical notes and train yourself to identify their pitch.</p>
+          <button class="text-link" data-page="training">
+            Start training <span>→</span>
+          </button>
+        </article>
+
+        <article class="feature-card card" data-page="piano">
+          <div class="feature-icon blue">⌘</div>
+          <span class="card-tag">VIRTUAL INSTRUMENT</span>
+          <h3>Explore the piano</h3>
+          <p>Get familiar with piano keys and discover how notes fit together.</p>
+          <button class="text-link" data-page="piano">
+            Open keyboard <span>→</span>
+          </button>
+        </article>
+
+        <article class="feature-card card" data-page="metronome">
+          <div class="feature-icon orange">♬</div>
+          <span class="card-tag">RHYTHM TRAINING</span>
+          <h3>Keep the rhythm</h3>
+          <p>Practice your timing, control your tempo, and stay in beat with a metronome.</p>
+          <button class="text-link" data-page="metronome">
+            Open metronome <span>→</span>
+          </button>
+        </article>
+
+        <article class="feature-card card" data-page="tuner">
+          <div class="feature-icon purple">♩</div>
+          <span class="card-tag">PITCH DETECTION</span>
+          <h3>Universal Tuner</h3>
+          <p>Use your microphone to detect notes and tune different musical instruments.</p>
+          <button class="text-link" data-page="tuner">
+            Open tuner <span>→</span>
+          </button>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ==================== MUSIC THEORY ROOM ==================== -->
+    <section id="music-theory" class="page">
+
+      <div class="theory-container">
+
+        <div class="theory-heading">
+          <p class="theory-eyebrow">PITCHPAL MUSIC THEORY ROOM</p>
+          <h1>Understand music<span class="brand-dot">.</span></h1>
+          <p>
+            Discover how music works. Learn the notes, scales, chords,
+            and musical ideas behind the songs you love.
+          </p>
+        </div>
+
+
+        <div class="theory-intro-card">
+          <div class="theory-intro-icon">🎼</div>
+
+          <div>
+            <span class="theory-label">WELCOME TO MUSIC THEORY</span>
+            <h2>Every song has a foundation.</h2>
+            <p>
+              Music theory helps you understand how notes work together.
+              Whether you play piano, guitar, or another instrument,
+              these lessons will help you become a more knowledgeable musician.
+            </p>
+          </div>
+        </div>
+
+
+        <!-- LESSON LIST -->
+        <div id="theory-lesson-list">
+
+          <div class="theory-section-heading">
+            <div>
+              <span class="theory-eyebrow">YOUR LEARNING PATH</span>
+              <h2>Explore the lessons</h2>
+              <p>Start with the basics and gradually build your knowledge.</p>
+            </div>
+          </div>
+
+
+          <div class="theory-lesson-grid">
+
+            <article class="theory-lesson-card" data-lesson="notes" tabindex="0" aria-label="Open notes lesson">
+              <div class="theory-lesson-icon purple">♫</div>
+              <span class="theory-lesson-number">LESSON 01</span>
+              <h3>Musical Notes</h3>
+              <p>Understand natural notes, sharps, flats, and the musical alphabet.</p>
+              <button class="theory-lesson-btn" data-lesson="notes">
+                Explore lesson <span>→</span>
+              </button>
+            </article>
+
+            <article class="theory-lesson-card" data-lesson="sheet" tabindex="0" aria-label="Open sheet lesson">
+              <div class="theory-lesson-icon blue">𝄞</div>
+              <span class="theory-lesson-number">LESSON 02</span>
+              <h3>Reading Sheet Music</h3>
+              <p>Learn the musical staff, clefs, note positions, and written music.</p>
+              <button class="theory-lesson-btn" data-lesson="sheet">
+                Explore lesson <span>→</span>
+              </button>
+            </article>
+
+            <article class="theory-lesson-card" data-lesson="rhythm" tabindex="0" aria-label="Open rhythm lesson">
+              <div class="theory-lesson-icon orange">♬</div>
+              <span class="theory-lesson-number">LESSON 03</span>
+              <h3>Rhythm and Timing</h3>
+              <p>Understand note durations, rests, beats, and time signatures.</p>
+              <button class="theory-lesson-btn" data-lesson="rhythm">
+                Explore lesson <span>→</span>
+              </button>
+            </article>
+
+            <article class="theory-lesson-card" data-lesson="scales" tabindex="0" aria-label="Open scales lesson">
+              <div class="theory-lesson-icon purple">♪</div>
+              <span class="theory-lesson-number">LESSON 04</span>
+              <h3>Musical Scales</h3>
+              <p>Discover major and minor scales and how their notes are organized.</p>
+              <button class="theory-lesson-btn" data-lesson="scales">
+                Explore lesson <span>→</span>
+              </button>
+            </article>
+
+            <article class="theory-lesson-card" data-lesson="chords" tabindex="0" aria-label="Open chords lesson">
+              <div class="theory-lesson-icon blue">♩</div>
+              <span class="theory-lesson-number">LESSON 05</span>
+              <h3>Chords</h3>
+              <p>Learn how notes combine to create major, minor, and seventh chords.</p>
+              <button class="theory-lesson-btn" data-lesson="chords">
+                Explore lesson <span>→</span>
+              </button>
+            </article>
+
+            <article class="theory-lesson-card" data-lesson="intervals" tabindex="0" aria-label="Open intervals lesson">
+              <div class="theory-lesson-icon orange">♫</div>
+              <span class="theory-lesson-number">LESSON 06</span>
+              <h3>Intervals</h3>
+              <p>Understand the distance between notes and how intervals shape music.</p>
+              <button class="theory-lesson-btn" data-lesson="intervals">
+                Explore lesson <span>→</span>
+              </button>
+            </article>
+
+            <article class="theory-lesson-card" data-lesson="circle" tabindex="0" aria-label="Open circle lesson">
+              <div class="theory-lesson-icon purple">◎</div>
+              <span class="theory-lesson-number">LESSON 07</span>
+              <h3>Circle of Fifths</h3>
+              <p>Explore key signatures, relative minor keys, and musical key relationships.</p>
+              <button class="theory-lesson-btn" data-lesson="circle">
+                Explore lesson <span>→</span>
+              </button>
+            </article>
+
+          </div>
+        </div>
+
+
+        <!-- LESSON VIEW -->
+        <div id="theory-lesson-view" hidden>
+
+          <div class="theory-lesson-navigation">
+            <button type="button" id="back-to-theory-lessons">
+              ← Back to lessons
+            </button>
+
+            <span id="theory-current-lesson">LESSON 01</span>
+          </div>
+
+
+          <div class="theory-progress-container">
+            <div class="theory-progress-info">
+              <span>Lesson progress</span>
+              <span id="theory-progress-text">0% complete</span>
+            </div>
+
+            <div class="theory-progress-track">
+              <div id="theory-progress-fill"></div>
+            </div>
+          </div>
+
+
+          <div class="theory-lesson-content">
+
+            <div class="theory-lesson-title">
+              <p class="theory-eyebrow" id="theory-lesson-label">LESSON 01</p>
+
+              <h2 id="theory-lesson-title">Musical Notes</h2>
+
+              <p id="theory-lesson-description">
+                Learn the basic building blocks of music.
+              </p>
+            </div>
+
+
+            <!-- JAVASCRIPT WILL INSERT THE SELECTED LESSON HERE -->
+            <div id="theory-lesson-material"></div>
+
+
+            <!-- KNOWLEDGE CHECK -->
+            <div class="theory-knowledge-check" id="theory-quiz">
+
+              <div class="theory-quiz-heading">
+                <span class="theory-eyebrow">TEST YOUR KNOWLEDGE</span>
+                <h3>Knowledge Check</h3>
+                <p>Answer the questions to see how much you've learned.</p>
+              </div>
+
+              <div id="theory-quiz-content"></div>
+
+              <div id="theory-quiz-feedback" aria-live="polite"></div>
+
+              <div class="theory-quiz-actions">
+                <button type="button" id="check-theory-answer">
+                  Check Answer
+                </button>
+
+                <button type="button" id="next-theory-question" hidden>
+                  Next Question →
+                </button>
+              </div>
+
+              <div id="theory-quiz-result" hidden>
+                <h3>Lesson Quiz Complete!</h3>
+                <p id="theory-quiz-score"></p>
+
+                <button type="button" id="retry-theory-quiz">
+                  Try Again ↻
+                </button>
+              </div>
+
+            </div>
+
+
+            <!-- LESSON NAVIGATION -->
+            <div class="theory-lesson-footer">
+
+              <button type="button" id="previous-theory-lesson">
+                ← Previous Lesson
+              </button>
+
+              <button type="button" id="next-theory-lesson">
+                Next Lesson →
+              </button>
+
+            </div>
+
+          </div>
+        </div>
+
+
+        <!-- ==================== LESSON CONTENT TEMPLATES ==================== -->
+
+        <!-- LESSON 01: MUSICAL NOTES -->
+        <template id="lesson-template-notes">
+
+          <div class="theory-material-section">
+            <h3>1. What are musical notes?</h3>
+            <p>
+              Musical notes are the basic building blocks of music.
+              Every melody, chord, and song is created by combining
+              different notes.
+            </p>
+            <p>
+              Each note represents a particular pitch. Pitch describes
+              how high or low a musical sound is.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>2. The seven natural notes</h3>
+            <p>
+              The musical alphabet contains seven natural notes.
+              They are represented by the letters A through G.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">THE MUSICAL ALPHABET</span>
+              <div class="theory-note-sequence">
+                <span>C</span><span>D</span><span>E</span>
+                <span>F</span><span>G</span><span>A</span><span>B</span>
+              </div>
+              <p>After B, the sequence starts again at C.</p>
+            </div>
+
+            <p>
+              On a piano, these natural notes correspond to the white keys.
+              Find C, D, E, F, G, A, and B, then notice how the pattern repeats.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>3. Sharps and flats</h3>
+            <p>
+              Music also uses notes between some of the natural notes.
+              These are represented using accidentals.
+            </p>
+
+            <div class="theory-definition-grid">
+              <div class="theory-definition">
+                <h4>Sharp (♯)</h4>
+                <p>Raises a note by one half step.</p>
+                <strong>C → C♯</strong>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Flat (♭)</h4>
+                <p>Lowers a note by one half step.</p>
+                <strong>D → D♭</strong>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Natural (♮)</h4>
+                <p>Cancels a previous sharp or flat.</p>
+                <strong>C♯ → C♮</strong>
+              </div>
+            </div>
+
+            <p>
+              A sharp and a flat can sometimes represent the same piano key.
+              For example, C♯ and D♭ sound the same in standard equal temperament.
+              These are called enharmonic equivalents.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>4. Half steps and whole steps</h3>
+            <p>
+              A half step is the smallest standard distance between two
+              neighboring keys on a piano.
+            </p>
+            <p>
+              A whole step is equal to two half steps.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">EXAMPLES</span>
+              <p><strong>C to C♯</strong> = one half step</p>
+              <p><strong>C to D</strong> = one whole step</p>
+              <p><strong>E to F</strong> = one half step</p>
+              <p><strong>B to C</strong> = one half step</p>
+            </div>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>5. Octaves</h3>
+            <p>
+              When you move from one note to the next note with the same
+              letter name, you reach an octave.
+            </p>
+            <p>
+              For example, C4 to C5 is one octave. The higher C has twice
+              the frequency of the lower C.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">REMEMBER</span>
+              <p>C – D – E – F – G – A – B – C</p>
+              <p>The final C begins a new octave.</p>
+            </div>
+          </div>
+
+          <div class="theory-summary">
+            <h3>Lesson Summary</h3>
+            <ul>
+              <li>There are seven natural notes: A, B, C, D, E, F, and G.</li>
+              <li>A sharp raises a note by one half step.</li>
+              <li>A flat lowers a note by one half step.</li>
+              <li>A whole step equals two half steps.</li>
+              <li>An octave connects two notes with the same letter name.</li>
+            </ul>
+          </div>
+
+        </template>
+
+
+        <!-- LESSON 02: READING SHEET MUSIC -->
+        <template id="lesson-template-sheet">
+
+          <div class="theory-material-section">
+            <h3>1. What is sheet music?</h3>
+            <p>
+              Sheet music is a written system used to represent music.
+              It tells musicians which notes to play and when to play them.
+            </p>
+            <p>
+              It uses symbols, lines, spaces, and other markings to
+              communicate musical information.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>2. The musical staff</h3>
+            <p>
+              The staff is made up of five horizontal lines and four spaces.
+              Notes are placed on these lines and spaces to show their pitch.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">FIVE STAFF LINES</span>
+              <div class="theory-staff-example">
+                <div>Line 5</div>
+                <div>Line 4</div>
+                <div>Line 3</div>
+                <div>Line 2</div>
+                <div>Line 1</div>
+              </div>
+              <p>Notes can be placed on a line or in a space.</p>
+            </div>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>3. The treble clef</h3>
+            <p>
+              The treble clef is commonly used for higher-pitched notes.
+              It is often used for the right hand in piano music.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">TREBLE CLEF LINES</span>
+              <h2>𝄞 E – G – B – D – F</h2>
+              <p>Remember the lines from bottom to top.</p>
+              <p>The spaces from bottom to top are F – A – C – E.</p>
+            </div>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>4. The bass clef</h3>
+            <p>
+              The bass clef is commonly used for lower-pitched notes.
+              It is often used for the left hand in piano music.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">BASS CLEF LINES</span>
+              <h2>𝄢 G – B – D – F – A</h2>
+              <p>Remember the lines from bottom to top.</p>
+              <p>The spaces from bottom to top are A – C – E – G.</p>
+            </div>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>5. Ledger lines</h3>
+            <p>
+              Ledger lines are short extra lines used when notes go
+              above or below the five-line staff.
+            </p>
+            <p>
+              For example, middle C is commonly written on a ledger line
+              between the treble and bass staves.
+            </p>
+          </div>
+
+          <div class="theory-summary">
+            <h3>Lesson Summary</h3>
+            <ul>
+              <li>Sheet music communicates musical information in written form.</li>
+              <li>The staff has five lines and four spaces.</li>
+              <li>The treble clef is commonly used for higher notes.</li>
+              <li>The bass clef is commonly used for lower notes.</li>
+              <li>Ledger lines extend the staff when necessary.</li>
+            </ul>
+          </div>
+
+        </template>
+
+
+        <!-- LESSON 03: RHYTHM AND TIMING -->
+        <template id="lesson-template-rhythm">
+
+          <div class="theory-material-section">
+            <h3>1. What is rhythm?</h3>
+            <p>
+              Rhythm is the arrangement of sounds and silences over time.
+              It gives music its movement and helps musicians play together.
+            </p>
+            <p>
+              Rhythm tells us how long to play a note and when to leave a rest.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>2. Note durations</h3>
+            <p>
+              Different note symbols represent different durations.
+              Their actual length depends on the tempo and time signature.
+            </p>
+
+            <div class="theory-definition-grid">
+              <div class="theory-definition">
+                <h4>Whole Note</h4>
+                <strong>4 beats</strong>
+                <p>Held for four quarter-note beats in common time.</p>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Half Note</h4>
+                <strong>2 beats</strong>
+                <p>Held for two quarter-note beats.</p>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Quarter Note</h4>
+                <strong>1 beat</strong>
+                <p>One basic beat in common time.</p>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Eighth Note</h4>
+                <strong>½ beat</strong>
+                <p>Two eighth notes fit into one quarter-note beat.</p>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Sixteenth Note</h4>
+                <strong>¼ beat</strong>
+                <p>Four sixteenth notes fit into one quarter-note beat.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>3. Rests</h3>
+            <p>
+              A rest is a symbol that tells a musician to remain silent
+              for a specific duration.
+            </p>
+            <p>
+              Rests are just as important as notes because silence is
+              part of musical rhythm.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">REMEMBER</span>
+              <p>A quarter rest lasts as long as a quarter note.</p>
+              <p>An eighth rest lasts as long as an eighth note.</p>
+            </div>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>4. Beats and tempo</h3>
+            <p>
+              A beat is the steady pulse that you feel in music.
+              Tempo describes how fast or slow those beats occur.
+            </p>
+            <p>
+              Tempo is commonly measured in BPM, which means beats per minute.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">TEMPO EXAMPLES</span>
+              <p><strong>60 BPM:</strong> 60 beats in one minute.</p>
+              <p><strong>120 BPM:</strong> 120 beats in one minute.</p>
+              <p><strong>180 BPM:</strong> 180 beats in one minute.</p>
+            </div>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>5. Time signatures</h3>
+            <p>
+              A time signature appears at the beginning of a piece of music.
+              It tells you how beats are grouped into measures.
+            </p>
+
+            <div class="theory-definition-grid">
+              <div class="theory-definition">
+                <h4>2/4</h4>
+                <p>Two quarter-note beats per measure.</p>
+              </div>
+
+              <div class="theory-definition">
+                <h4>3/4</h4>
+                <p>Three quarter-note beats per measure.</p>
+              </div>
+
+              <div class="theory-definition">
+                <h4>4/4</h4>
+                <p>Four quarter-note beats per measure.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="theory-summary">
+            <h3>Lesson Summary</h3>
+            <ul>
+              <li>Rhythm organizes sounds and silences over time.</li>
+              <li>Notes have different durations.</li>
+              <li>Rests represent silence.</li>
+              <li>Tempo measures the speed of the beat.</li>
+              <li>Time signatures organize beats into measures.</li>
+            </ul>
+          </div>
+
+        </template>
+
+
+        <!-- LESSON 04: MUSICAL SCALES -->
+        <template id="lesson-template-scales">
+
+          <div class="theory-material-section">
+            <h3>1. What is a musical scale?</h3>
+            <p>
+              A musical scale is an organized sequence of notes arranged
+              from low to high or high to low.
+            </p>
+            <p>
+              Scales provide the foundation for melodies, harmonies,
+              and many musical compositions.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>2. The major scale</h3>
+            <p>
+              The major scale is commonly associated with a bright
+              or cheerful sound.
+            </p>
+            <p>
+              Its pattern uses whole steps (W) and half steps (H).
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">MAJOR SCALE FORMULA</span>
+              <h2>W – W – H – W – W – W – H</h2>
+              <p>W = Whole step</p>
+              <p>H = Half step</p>
+            </div>
+
+            <p>
+              The C major scale is C – D – E – F – G – A – B – C.
+              It uses only natural notes.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>3. The natural minor scale</h3>
+            <p>
+              The natural minor scale is commonly associated with a darker
+              or more serious sound.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">NATURAL MINOR FORMULA</span>
+              <h2>W – H – W – W – H – W – W</h2>
+              <p>W = Whole step</p>
+              <p>H = Half step</p>
+            </div>
+
+            <p>
+              The A natural minor scale is A – B – C – D – E – F – G – A.
+              It also uses only natural notes.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>4. Comparing major and minor</h3>
+            <div class="theory-definition-grid">
+              <div class="theory-definition">
+                <h4>C Major</h4>
+                <p>C – D – E – F – G – A – B – C</p>
+                <strong>Major scale</strong>
+              </div>
+
+              <div class="theory-definition">
+                <h4>A Minor</h4>
+                <p>A – B – C – D – E – F – G – A</p>
+                <strong>Natural minor scale</strong>
+              </div>
+            </div>
+
+            <p>
+              C major and A natural minor contain the same notes,
+              but they begin on different notes and have different
+              tonal centers.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>5. Why scales matter</h3>
+            <p>
+              Learning scales helps musicians understand melodies,
+              recognize key signatures, build chords, and create
+              musical ideas.
+            </p>
+          </div>
+
+          <div class="theory-summary">
+            <h3>Lesson Summary</h3>
+            <ul>
+              <li>A scale is an organized sequence of notes.</li>
+              <li>The major scale follows W–W–H–W–W–W–H.</li>
+              <li>The natural minor scale follows W–H–W–W–H–W–W.</li>
+              <li>C major and A minor contain the same natural notes.</li>
+              <li>Scales are useful for melodies, chords, and composition.</li>
+            </ul>
+          </div>
+
+        </template>
+
+
+        <!-- LESSON 05: CHORDS -->
+        <template id="lesson-template-chords">
+
+          <div class="theory-material-section">
+            <h3>1. What is a chord?</h3>
+            <p>
+              A chord is a group of notes played together.
+              Chords help create harmony and support melodies.
+            </p>
+            <p>
+              Many common chords are built by combining three notes,
+              called a triad.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>2. Major chords</h3>
+            <p>
+              A major triad is built using a root note, a major third,
+              and a perfect fifth.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">C MAJOR CHORD</span>
+              <h2>C – E – G</h2>
+              <p>Root: C</p>
+              <p>Major third: E</p>
+              <p>Perfect fifth: G</p>
+            </div>
+
+            <p>
+              A major chord formula is 1 – 3 – 5.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>3. Minor chords</h3>
+            <p>
+              A minor triad uses a root note, a minor third,
+              and a perfect fifth.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">C MINOR CHORD</span>
+              <h2>C – E♭ – G</h2>
+              <p>Root: C</p>
+              <p>Minor third: E♭</p>
+              <p>Perfect fifth: G</p>
+            </div>
+
+            <p>
+              A minor chord formula is 1 – ♭3 – 5.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>4. Other common triads</h3>
+
+            <div class="theory-definition-grid">
+              <div class="theory-definition">
+                <h4>Diminished</h4>
+                <strong>1 – ♭3 – ♭5</strong>
+                <p>Example: C – E♭ – G♭</p>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Augmented</h4>
+                <strong>1 – 3 – ♯5</strong>
+                <p>Example: C – E – G♯</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>5. Seventh chords</h3>
+            <p>
+              Seventh chords add another note above a basic triad.
+              This creates a richer harmony.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">C MAJOR SEVENTH</span>
+              <h2>C – E – G – B</h2>
+              <p>Formula: 1 – 3 – 5 – 7</p>
+            </div>
+          </div>
+
+          <div class="theory-summary">
+            <h3>Lesson Summary</h3>
+            <ul>
+              <li>Chords combine multiple notes to create harmony.</li>
+              <li>Major triads use 1–3–5.</li>
+              <li>Minor triads use 1–♭3–5.</li>
+              <li>Diminished and augmented triads change the fifth.</li>
+              <li>Seventh chords add a fourth note to a triad.</li>
+            </ul>
+          </div>
+
+        </template>
+
+
+        <!-- LESSON 06: INTERVALS -->
+        <template id="lesson-template-intervals">
+
+          <div class="theory-material-section">
+            <h3>1. What is an interval?</h3>
+            <p>
+              An interval is the distance in pitch between two notes.
+              Intervals are important in melodies, chords, and harmony.
+            </p>
+            <p>
+              Intervals can be measured by counting letter names
+              and identifying the number of half steps between notes.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>2. Interval numbers</h3>
+            <p>
+              The interval number is determined by counting the note
+              letters from the starting note to the ending note.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">EXAMPLES</span>
+              <p>C to C = Unison (1st)</p>
+              <p>C to D = Second</p>
+              <p>C to E = Third</p>
+              <p>C to F = Fourth</p>
+              <p>C to G = Fifth</p>
+              <p>C to A = Sixth</p>
+              <p>C to B = Seventh</p>
+              <p>C to the next C = Octave (8th)</p>
+            </div>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>3. Half-step distances</h3>
+            <p>
+              The quality of an interval depends on its size in half steps
+              and its interval number.
+            </p>
+
+            <div class="theory-definition-grid">
+              <div class="theory-definition">
+                <h4>Minor 2nd</h4>
+                <strong>1 half step</strong>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Major 2nd</h4>
+                <strong>2 half steps</strong>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Minor 3rd</h4>
+                <strong>3 half steps</strong>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Major 3rd</h4>
+                <strong>4 half steps</strong>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Perfect 4th</h4>
+                <strong>5 half steps</strong>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Perfect 5th</h4>
+                <strong>7 half steps</strong>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Minor 6th</h4>
+                <strong>8 half steps</strong>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Major 6th</h4>
+                <strong>9 half steps</strong>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Minor 7th</h4>
+                <strong>10 half steps</strong>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Major 7th</h4>
+                <strong>11 half steps</strong>
+              </div>
+
+              <div class="theory-definition">
+                <h4>Perfect Octave</h4>
+                <strong>12 half steps</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>4. Why intervals matter</h3>
+            <p>
+              Intervals help musicians recognize melodies, build chords,
+              understand harmony, and identify the distance between notes.
+            </p>
+            <p>
+              For example, a major third is used in a major triad,
+              while a minor third is used in a minor triad.
+            </p>
+          </div>
+
+          <div class="theory-summary">
+            <h3>Lesson Summary</h3>
+            <ul>
+              <li>An interval is the distance between two pitches.</li>
+              <li>Interval numbers are based on note-letter counting.</li>
+              <li>Half-step distances help identify interval quality.</li>
+              <li>Intervals are essential for melodies and chords.</li>
+            </ul>
+          </div>
+
+        </template>
+
+
+        <!-- LESSON 07: CIRCLE OF FIFTHS -->
+        <template id="lesson-template-circle">
+
+          <div class="theory-material-section">
+            <h3>1. What is the Circle of Fifths?</h3>
+            <p>
+              The Circle of Fifths is a diagram that shows the relationships
+              between the twelve musical keys.
+            </p>
+            <p>
+              It organizes keys according to their key signatures
+              and their distance from one another.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>2. Moving clockwise</h3>
+            <p>
+              Moving clockwise around the circle follows ascending
+              perfect fifths.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">CLOCKWISE ORDER</span>
+              <h2>C → G → D → A → E → B</h2>
+              <p>Continue through F♯, C♯, G♯, D♯, A♯, and F.</p>
+            </div>
+
+            <p>
+              Each step clockwise adds one sharp to the key signature
+              until the sharp keys cycle through the twelve keys.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>3. Moving counterclockwise</h3>
+            <p>
+              Moving counterclockwise follows descending perfect fifths,
+              which is equivalent to ascending perfect fourths.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">COUNTERCLOCKWISE ORDER</span>
+              <h2>C → F → B♭ → E♭ → A♭ → D♭</h2>
+              <p>Continue through G♭, C♭, and the remaining keys.</p>
+            </div>
+
+            <p>
+              Each step counterclockwise adds one flat to the key signature.
+            </p>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>4. Relative major and minor keys</h3>
+            <p>
+              Every major key has a relative minor key.
+              They share the same key signature but have different
+              tonal centers.
+            </p>
+
+            <div class="theory-example-box">
+              <span class="theory-example-label">EXAMPLE</span>
+              <h2>C Major ↔ A Minor</h2>
+              <p>Both keys contain no sharps or flats.</p>
+              <p>C major begins on C; A minor begins on A.</p>
+            </div>
+          </div>
+
+          <div class="theory-material-section">
+            <h3>5. Why musicians use it</h3>
+            <p>
+              The Circle of Fifths helps musicians identify key signatures,
+              find relative minor keys, understand chord relationships,
+              and plan chord progressions.
+            </p>
+          </div>
+
+          <div class="theory-summary">
+            <h3>Lesson Summary</h3>
+            <ul>
+              <li>The Circle of Fifths organizes the twelve musical keys.</li>
+              <li>Clockwise movement follows ascending perfect fifths.</li>
+              <li>Counterclockwise movement follows ascending perfect fourths.</li>
+              <li>Clockwise movement adds sharps.</li>
+              <li>Counterclockwise movement adds flats.</li>
+              <li>Relative major and minor keys share a key signature.</li>
+            </ul>
+          </div>
+
+        </template>
+
+      </div>
+    </section>
+
+
+
+    <!-- ==================== TRAINING ROOM ==================== -->
+    <section id="training" class="page">
+
+      <div class="training-container">
+
+        <div class="training-heading">
+          <p class="training-eyebrow">PITCHPAL TRAINING ROOM</p>
+          <h1>Train your ears.</h1>
+          <p>Listen carefully and identify the note you hear.</p>
+        </div>
+
+
+        <!-- NOTE RECOGNITION -->
+        <div class="training-card" id="quiz-panel">
+
+          <div class="training-top-row">
+            <div>
+              <span class="training-label">YOUR FIRST LEVEL</span>
+              <h2>Chromatic Notes</h2>
+            </div>
+            <span class="training-count" id="question-count">1 / 10</span>
+          </div>
+
+          <div class="training-progress">
+            <div id="progress-fill"></div>
+          </div>
+
+          <div class="training-score-row">
+            <span>Progress</span>
+            <strong id="score-display">Score: 0</strong>
+          </div>
+
+          <div class="training-listen">
+            <div class="sound-orb">
+              <span>♪</span>
+            </div>
+
+            <h3>Which note did you hear?</h3>
+            <p>Tap below to listen. You can replay the note as many times as you need.</p>
+
+            <button id="play-note-btn" class="play-note-btn">
+              <span>▶</span> Play note
+            </button>
+          </div>
+
+          <div class="answer-grid" id="answer-grid">
+            <button class="answer-btn" data-note="C">C</button>
+            <button class="answer-btn" data-note="C#">C♯ / D♭</button>
+            <button class="answer-btn" data-note="D">D</button>
+            <button class="answer-btn" data-note="D#">D♯ / E♭</button>
+            <button class="answer-btn" data-note="E">E</button>
+            <button class="answer-btn" data-note="F">F</button>
+            <button class="answer-btn" data-note="F#">F♯ / G♭</button>
+            <button class="answer-btn" data-note="G">G</button>
+            <button class="answer-btn" data-note="G#">G♯ / A♭</button>
+            <button class="answer-btn" data-note="A">A</button>
+            <button class="answer-btn" data-note="A#">A♯ / B♭</button>
+            <button class="answer-btn" data-note="B">B</button>
+          </div>
+
+          <p id="feedback-message" class="feedback-message" aria-live="polite">
+            Listen to the note, then choose your answer.
+          </p>
+
+          <button id="next-question-btn" class="next-question-btn" disabled>
+            Next question →
+          </button>
+
+        </div>
+
+
+        <!-- NOTE RECOGNITION RESULTS -->
+        <div class="training-card results-card" id="results-panel" hidden>
+
+          <div class="results-icon">♫</div>
+          <p class="training-eyebrow">SESSION COMPLETE</p>
+          <h2>Nice work!</h2>
+
+          <p id="final-score">You scored 0 out of 10.</p>
+          <p id="final-message">Every practice session helps train your ears.</p>
+
+          <button id="restart-quiz-btn" class="next-question-btn">
+            Practice again ↻
+          </button>
+
+        </div>
+
+
+        <!-- MUSICAL MEMORY TRAINING -->
+        <div class="training-card memory-card" id="memory-panel" hidden>
+
+          <div class="training-top-row">
+            <div>
+              <span class="training-label">YOUR SECOND LEVEL</span>
+              <h2>Musical Memory</h2>
+            </div>
+            <span class="training-count">LEVEL 2</span>
+          </div>
+
+          <div class="training-listen">
+
+            <div class="sound-orb">
+              <span>♫</span>
+            </div>
+
+            <h3>Remember the notes in order!</h3>
+
+            <p>
+              Listen to the sequence carefully, then select the notes
+              in the exact order you heard them.
+            </p>
+
+            <div class="memory-settings">
+              <label for="memory-length">Number of notes:</label>
+              <select id="memory-length">
+                <option value="3">3 Notes</option>
+                <option value="4">4 Notes</option>
+                <option value="5">5 Notes</option>
+              </select>
+            </div>
+
+            <button id="play-sequence-btn" class="play-note-btn">
+              <span>▶</span> Play sequence
+            </button>
+
+          </div>
+
+
+          <div class="memory-answer-section">
+
+            <h3>Your answer</h3>
+            <p>Select the notes in the order you heard them.</p>
+
+            <div id="memory-answer-slots" class="memory-answer-slots">
+              <span class="memory-slot">1</span>
+              <span class="memory-slot">2</span>
+              <span class="memory-slot">3</span>
+            </div>
+
+            <div class="memory-answer-grid">
+              <button class="memory-answer-btn" data-note="C">C</button>
+              <button class="memory-answer-btn" data-note="C#">C♯ / D♭</button>
+              <button class="memory-answer-btn" data-note="D">D</button>
+              <button class="memory-answer-btn" data-note="D#">D♯ / E♭</button>
+              <button class="memory-answer-btn" data-note="E">E</button>
+              <button class="memory-answer-btn" data-note="F">F</button>
+              <button class="memory-answer-btn" data-note="F#">F♯ / G♭</button>
+              <button class="memory-answer-btn" data-note="G">G</button>
+              <button class="memory-answer-btn" data-note="G#">G♯ / A♭</button>
+              <button class="memory-answer-btn" data-note="A">A</button>
+              <button class="memory-answer-btn" data-note="A#">A♯ / B♭</button>
+              <button class="memory-answer-btn" data-note="B">B</button>
+            </div>
+
+            <div class="memory-controls">
+              <button id="remove-memory-note-btn">Undo</button>
+              <button id="clear-memory-answer-btn">Clear</button>
+            </div>
+
+          </div>
+
+
+          <p id="memory-feedback" class="feedback-message" aria-live="polite">
+            Press Play Sequence to begin.
+          </p>
+
+          <button id="submit-memory-answer-btn" class="next-question-btn" disabled>
+            Submit answer →
+          </button>
+
+          <div class="memory-action-buttons">
+            <button id="try-again-memory-btn" hidden>Try Again</button>
+            <button id="show-memory-answer-btn" hidden>Show Answer</button>
+            <button id="next-memory-sequence-btn" hidden>Next sequence →</button>
+          </div>
+
+          <button id="back-to-note-training-btn" class="next-training-btn">
+            ← Back to Note Recognition
+          </button>
+
+        </div>
+
+
+        <p class="training-tip">
+          <strong>Practice tip:</strong> Try humming the sound after you hear it.
+          Connecting a note to your voice can help you remember its pitch.
+        </p>
+
+        <div class="next-training-container">
+          <button id="proceed-to-memory" class="next-training-btn">
+            Proceed to Next Training
+            <span>→</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+
+    <!-- ==================== PIANO ROOM ==================== -->
+    <section id="piano" class="page">
+
+      <div class="piano-container">
+
+        <div class="piano-heading">
+          <p class="piano-eyebrow">PITCHPAL PIANO ROOM</p>
+          <h1>Play your notes<span class="brand-dot">.</span></h1>
+          <p>Explore the piano, listen to each note, and train your musical ear.</p>
+        </div>
+
+
+        <div class="piano-card">
+
+          <div class="piano-toolbar">
+            <div>
+              <span class="piano-label">NOW PLAYING</span>
+              <h2 id="current-note">Ready to play</h2>
+            </div>
+
+            <div class="piano-octave">
+              <span>OCTAVE</span>
+              <strong>4</strong>
+            </div>
+          </div>
+
+
+          <div class="piano-instructions">
+            <span>♪</span>
+            Click any piano key to hear its note.
+          </div>
+
+
+          <div class="piano-keyboard-wrapper">
+
+            <div class="piano-keyboard" id="piano-keyboard">
+
+              <button class="piano-key white-key" data-note="C4"><span>C</span></button>
+              <button class="piano-key white-key" data-note="D4"><span>D</span></button>
+              <button class="piano-key white-key" data-note="E4"><span>E</span></button>
+              <button class="piano-key white-key" data-note="F4"><span>F</span></button>
+              <button class="piano-key white-key" data-note="G4"><span>G</span></button>
+              <button class="piano-key white-key" data-note="A4"><span>A</span></button>
+              <button class="piano-key white-key" data-note="B4"><span>B</span></button>
+              <button class="piano-key white-key" data-note="C5"><span>C</span></button>
+
+              <button class="piano-key black-key" data-note="C#4" style="--key-position: 1"><span>C#</span></button>
+              <button class="piano-key black-key" data-note="D#4" style="--key-position: 2"><span>D#</span></button>
+              <button class="piano-key black-key" data-note="F#4" style="--key-position: 4"><span>F#</span></button>
+              <button class="piano-key black-key" data-note="G#4" style="--key-position: 5"><span>G#</span></button>
+              <button class="piano-key black-key" data-note="A#4" style="--key-position: 6"><span>A#</span></button>
+
+            </div>
+          </div>
+
+
+          <div class="piano-legend">
+            <span><i class="legend-white"></i> Natural notes</span>
+            <span><i class="legend-black"></i> Sharp notes</span>
+          </div>
+
+        </div>
+
+
+        <p class="piano-tip">
+          <strong>Practice tip:</strong> Play C, D, E, F, G, A, and B in order.
+          Listen to how each note sounds different.
+        </p>
+
+      </div>
+    </section>
+
+
+
+    <!-- ==================== METRONOME ROOM ==================== -->
+    <section id="metronome" class="page">
+
+      <div class="metronome-container">
+
+        <div class="metronome-heading">
+          <p class="metronome-eyebrow">PITCHPAL METRONOME ROOM</p>
+          <h1>Find your rhythm<span class="brand-dot">.</span></h1>
+          <p>Build your timing, stay on beat, and practice at your own pace.</p>
+        </div>
+
+
+        <div class="metronome-card">
+
+          <div class="metronome-top">
+            <div>
+              <span class="metronome-label">CURRENT TEMPO</span>
+              <p>Beats per minute</p>
+            </div>
+
+            <div class="tempo-display">
+              <strong id="bpm-display">120</strong>
+              <span>BPM</span>
+            </div>
+          </div>
+
+
+          <div class="tempo-controls">
+            <button id="decrease-bpm" class="tempo-adjust-btn" aria-label="Decrease BPM">−</button>
+
+            <input
+              type="range"
+              id="bpm-slider"
+              min="40"
+              max="240"
+              value="120"
+              aria-label="Tempo in beats per minute"
+            />
+
+            <button id="increase-bpm" class="tempo-adjust-btn" aria-label="Increase BPM">+</button>
+          </div>
+
+
+          <div class="tempo-limits">
+            <span>40 BPM</span>
+            <span>240 BPM</span>
+          </div>
+
+
+          <div class="metronome-options">
+
+            <div class="metro-option">
+              <label for="time-signature">TIME SIGNATURE</label>
+              <select id="time-signature">
+                <option value="2">2/4</option>
+                <option value="3">3/4</option>
+                <option value="4" selected>4/4</option>
+              </select>
+            </div>
+
+
+            <div class="metro-option">
+              <label for="metro-volume">VOLUME</label>
+              <div class="volume-control">
+                <span>♪</span>
+                <input
+                  type="range"
+                  id="metro-volume"
+                  min="0"
+                  max="100"
+                  value="70"
+                  aria-label="Metronome volume"
+                />
+              </div>
+            </div>
+
+          </div>
+
+
+          <div class="beat-display">
+            <span class="metronome-label">BEAT</span>
+
+            <div class="beat-indicators" id="beat-indicators">
+              <span class="beat-dot active"></span>
+              <span class="beat-dot"></span>
+              <span class="beat-dot"></span>
+              <span class="beat-dot"></span>
+            </div>
+
+            <p id="beat-count">Ready to begin</p>
+          </div>
+
+
+          <div class="metronome-actions">
+            <button id="start-metronome" class="metro-start-btn">▶ Start</button>
+            <button id="stop-metronome" class="metro-stop-btn" disabled>■ Stop</button>
+          </div>
+
+
+          <button id="tap-tempo" class="tap-tempo-btn">Tap Tempo</button>
+
+          <p id="metronome-message" class="metronome-message" aria-live="polite">
+            Set your tempo and press Start when you're ready.
+          </p>
+
+        </div>
+
+
+        <p class="metronome-tip">
+          <strong>Practice tip:</strong> Start at a slower tempo.
+          Focus on playing evenly before gradually increasing your speed.
+        </p>
+
+      </div>
+    </section>
+
+
+
+    <!-- ==================== UNIVERSAL TUNER ROOM ==================== -->
+    <section id="tuner" class="page">
+
+      <div class="tuner-container">
+
+        <div class="tuner-heading">
+          <p class="tuner-eyebrow">PITCHPAL UNIVERSAL TUNER</p>
+          <h1>Find your pitch<span class="brand-dot">.</span></h1>
+          <p>
+            Tune your instrument with real-time pitch detection.
+            Listen, adjust, and get perfectly in tune.
+          </p>
+        </div>
+
+
+        <div class="tuner-card">
+
+          <div class="tuner-top-row">
+            <div>
+              <span class="tuner-label">CHROMATIC TUNER</span>
+              <h2>Universal Pitch Detection</h2>
+            </div>
+
+            <span class="tuner-status" id="tuner-status">Not listening</span>
+          </div>
+
+
+          <div class="tuner-note-display">
+            <p class="tuner-small-label">DETECTED NOTE</p>
+            <div class="tuner-note" id="tuner-note">--</div>
+            <p class="tuner-octave" id="tuner-octave">Play a note to begin</p>
+          </div>
+
+
+          <div class="tuner-meter-section">
+
+            <div class="tuner-meter-labels">
+              <span>♭ Flat</span>
+              <span>In Tune</span>
+              <span>Sharp ♯</span>
+            </div>
+
+            <div class="tuner-meter" id="tuner-meter">
+              <div class="tuner-meter-center"></div>
+              <div class="tuner-meter-needle" id="tuner-needle"></div>
+            </div>
+
+            <p class="tuner-feedback" id="tuner-feedback" aria-live="polite">
+              Start the tuner and play a note.
+            </p>
+
+          </div>
+
+
+          <div class="tuner-frequency-card">
+            <div>
+              <span class="tuner-small-label">DETECTED FREQUENCY</span>
+              <strong id="tuner-frequency">-- Hz</strong>
+            </div>
+
+            <div>
+              <span class="tuner-small-label">PITCH DIFFERENCE</span>
+              <strong id="tuner-cents">-- cents</strong>
+            </div>
+          </div>
+
+
+          <div class="tuner-controls">
+            <button id="start-tuner-btn" class="tuner-start-btn">
+              <span>🎙</span> Start Tuning
+            </button>
+
+            <button id="stop-tuner-btn" class="tuner-stop-btn" disabled>
+              ■ Stop
+            </button>
+          </div>
+
+
+          <p class="tuner-message" id="tuner-message" aria-live="polite">
+            Allow microphone access when your browser asks for permission.
+          </p>
+
+        </div>
+
+
+        <div class="tuner-info-card">
+          <div class="tuner-info-icon">♫</div>
+
+          <div>
+            <h3>How to use the tuner</h3>
+            <p>
+              Place your instrument near your device's microphone.
+              Play one note at a time and watch the tuning indicator.
+              Adjust your instrument until the needle reaches the center.
+            </p>
+          </div>
+        </div>
+
+
+        <div class="tuner-instruments">
+          <p class="tuner-small-label">MADE FOR DIFFERENT INSTRUMENTS</p>
+
+          <div class="tuner-instrument-grid">
+            <div class="tuner-instrument"><span>🎸</span><p>Guitar</p></div>
+            <div class="tuner-instrument"><span>🎸</span><p>Bass</p></div>
+            <div class="tuner-instrument"><span>🎻</span><p>Violin</p></div>
+            <div class="tuner-instrument"><span>🎼</span><p>Keyboard</p></div>
+            <div class="tuner-instrument"><span>🎵</span><p>Ukulele</p></div>
+            <div class="tuner-instrument"><span>♪</span><p>Others</p></div>
+          </div>
+        </div>
+
+
+        <p class="tuner-tip">
+          <strong>Practice tip:</strong> Play one note at a time and let it ring
+          clearly. Background noise can affect pitch detection.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+
+    <a href="#" class="brand" data-page="home">
+      <span class="brand-icon">♫</span>
+      PitchPal<span class="brand-dot">.</span>
+    </a>
+
+    <p>Learn music by listening. Grow by playing.</p>
+
+  </footer>
+
+</div>
+<script src="PitchPal.js"></script>
+</body>
+</html>
